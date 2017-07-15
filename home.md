@@ -2,9 +2,9 @@
 适用于 Debian / Ubuntu  
 更新记录  releases: https://github.com/nanqinlang/tcp_nanqinlang/releases
 ## 分类 Wiki
-- 脚本用法  https://github.com/nanqinlang/tcp_nanqinlang/wiki/shell  
-- 膜改说明  https://github.com/nanqinlang/tcp_nanqinlang/wiki/mogic  
-- 手动加载  https://github.com/nanqinlang/tcp_nanqinlang/wiki/ko
+- 脚本用法  https://github.com/nanqinlang/tcp_nanqinlang/wiki/bash  
+- 手动加载  https://github.com/nanqinlang/tcp_nanqinlang/wiki/ko  
+- 膜改说明  https://github.com/nanqinlang/tcp_nanqinlang/wiki/mogic
 ## 疑惑/反馈 请 issue 或 联系我  
 - Telegram @KotoriHusband  
 - Twitter  @SinderyMinami  
