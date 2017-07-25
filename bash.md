@@ -6,8 +6,7 @@ command : `{ install | start | status | upgrade | stop }`
 - 运行 `install` 过程中 会在当前目录下载三个deb: `image` / `headers_all` / `headers_bit`  
 脚本运行过程中 `生成的文件` 除了日志输出位于 `/home` 外，其他全部均位于 `/home/tcp_nanqinlang` 目录
 - 运行 `install` 过程中 会在 `/etc/sysctl.conf` 中添加三项设置: fastopen/fq_codel/tcp_nanqinlang
-- 若不是第一次运行 `install` 将会再次安装 headers (不会重复下载deb) 一般情况下不用在意此问题
-- 注意运行完命令后 请一定检查 内核更换是否成功 ( `install` 完成后会列出 `当前已安装内核列表` 供用户核对)  
+- 若选择安装内核版本`4.12.2` 则不需再运行 `start` command，install 完成后直接reboot就行，可用 `status` command进行验证
 确认后 `reboot`  
 重启开机后 `start`
 ### 2. start 启用算法
