@@ -1,6 +1,6 @@
 ## 脚本用法说明
-command : `{ install | start | status | upgrade | stop }`  
-根据运行的 `command` ，会输出 logfile: `/home/tcp_nanqinlang/{commmand}.log`
+command : `{ install | start | status | upgrade | uninstall }`  
+根据运行的 `command` ，会输出 logfile: `/home/tcp_nanqinlang_{commmand}.log`
 ### 1. install 安装内核
     此命令用于替换系统内核为最新版本，若 您的当前内核 已是 `v4.9.3` 及以上，可略过此步骤，并直接 `start`
 - 运行 `install` 过程中 会在当前目录下载三个deb: `image` / `headers_all` / `headers_bit`  
@@ -17,7 +17,7 @@ command : `{ install | start | status | upgrade | stop }`
     此命令用于检查 `tcp_nanqinlang` 是否已被 加载(install) 和 启用(running)
 ### 4. upgrade 检测更新
     此命令用于将 `系统内核版本` 升级至最新
-### 5. stop 停止算法
+### 5. uninstall 停止算法
     此命令用于 `卸载` 算法
-- 运行 `stop` 过程后 并不会删除已安装的内核，仅 移除 `sysctl.conf`的tcp_nanqinlang，then  
+- 运行 `uninstall` 过程后 并不会删除已安装的内核，仅 移除 `sysctl.conf`的tcp_nanqinlang，then  
 `reboot` 后模块才会停止运行
