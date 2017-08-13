@@ -2,7 +2,7 @@
 command : `{ install | start | status | upgrade | uninstall }`  
 根据运行的 `command` ，会输出 logfile: `/home/tcp_nanqinlang_{commmand}.log`
 ### 1. install 安装内核
-    此命令用于替换系统内核为最新版本，若 您的当前内核 已是 `v4.9.3` 及以上，可略过此步骤，并直接 `start`
+    此命令用于安装指定内核版本，若 您的当前内核 已是 `v4.9.3` 及以上，可略过此步骤，并直接 `start`
 - 运行 `install` 过程中 会在当前目录下载三个deb: `image` / `headers_all` / `headers_bit`  
 脚本运行过程中 `生成的文件` 除了日志输出位于 `/home` 外，其他全部均位于 `/home/tcp_nanqinlang` 目录
 - 运行 `install` 过程中 会在 `/etc/sysctl.conf` 中添加三项设置: fastopen/fq_codel/tcp_nanqinlang
